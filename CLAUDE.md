@@ -4,6 +4,8 @@ This file provides project-specific guidance to Claude Code (claude.ai/code) for
 
 Tracking: GitHub issues (ashitaka1/go-pn532); owner ashitaka1; model 4
 
+@~/.claude/development.md
+
 ## About This Project
 
 Go library for NXP PN532 NFC readers. Supports UART/I2C/SPI transports and NTAG21X/MIFARE Classic/FeliCa tags with NDEF read/write.
